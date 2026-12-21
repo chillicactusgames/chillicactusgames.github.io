@@ -1,3 +1,5 @@
+google.com, pub-5879956845841298, DIRECT, f08c47fec0942fa0
+
 unity.com, 2928501, DIRECT, 96cabb5fbdde37a7
 
 loopme.com, 9621, RESELLER, 6c8d5f95897a5a3b
