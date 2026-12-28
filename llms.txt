@@ -1,0 +1,17 @@
+# ChilliCactus Games
+
+> ChilliCactus Games is a human-first indie games studio that makes mobile games for Android. Every game below is on Google Play, apart from Branch Line II, which is coming soon.
+
+Contact: helpchillicactusgames@gmail.com
+
+## Games
+
+- [Branch Line](https://chillicactusgames.github.io/games/branch-line.html): relaxing train track logic puzzles set in rural England. 150 puzzles across five worlds (Applewick, Willowbrook, Foxcombe, Amberley, Slateside), then 150 Night puzzles where some counts are missing; a Daily puzzle, Endless and Zen modes. No adverts, no in-app purchases, plays offline. [Google Play](https://play.google.com/store/apps/details?id=com.chillicactusgames.branchline) · free first world: [Branch Line Lite](https://play.google.com/store/apps/details?id=com.chillicactusgames.branchlinelite)
+- [Branch Line II](https://chillicactusgames.github.io/games/branch-line-ii.html): the sequel to Branch Line, with two steam trains (blue A to B, red X to Y) across six worlds (Perrydale, Milkwood, Frostmoor, Saltsea, Moonglass, Stormhaven): 180 puzzles from 4x4 to 11x11 with junctions and tunnels, Heritage Line (faded sepia boards with some counts missing), the Daily Line, Endless and Zen modes. Coming soon to Google Play.
+- [Tuk-Tuk Mania](https://chillicactusgames.github.io/games/tuk-tuk-mania.html): arcade racing through traffic in 20 Indian cities, with 150 tuk-tuks to collect. [Google Play](https://play.google.com/store/apps/details?id=com.chillicactusgames.tuktukmania)
+- [Pocket Collider](https://chillicactusgames.github.io/games/pocket-collider.html): idle particle physics game; smash protons, upgrade your collider and discover new particles. [Google Play](https://play.google.com/store/apps/details?id=com.chillicactusgames.pocketcollider)
+- [Kafka Kube](https://chillicactusgames.github.io/games/kafka-kube.html): rotate the maze to solve physics puzzles with spikes, saws, keys and portals. [Google Play](https://play.google.com/store/apps/details?id=com.ChilliCactusGames.KafkaKube)
+- [MiniChess](https://chillicactusgames.github.io/games/minichess.html): chess on a 6x6 board with four modes. [Google Play](https://play.google.com/store/apps/details?id=com.chillicactusgames.minichess)
+- [ARX](https://chillicactusgames.github.io/games/arx.html): roguelike dungeon crawler. [Google Play](https://play.google.com/store/apps/details?id=com.chillicactusgames.arx)
+- [Paint Spill](https://chillicactusgames.github.io/games/paint-spill.html): colour flood puzzle game with 320 levels. [Google Play](https://play.google.com/store/apps/details?id=com.chillicactusgames.paintspill)
+- [ImpossiBall](https://chillicactusgames.github.io/games/impossiball.html): tilt your phone to roll a ball through mazes. [Google Play](https://play.google.com/store/apps/details?id=com.chillicactusgames.impossiball)
